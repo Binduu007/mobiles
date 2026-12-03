@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Deepak Mobiles & Electronics Shop | Smartphones, Gadgets & Electronics</title>
+  <meta name="description" content="Explore smartphones, mobile accessories, gadgets and home electronics at Deepak Mobiles & Electronics Shop. Contact us for product details, availability and enquiries.">
+  <meta name="keywords" content="Deepak Mobiles, electronics shop, mobile shop, smartphones, mobile accessories, electronics, gadgets, chargers, earphones, smart watches">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deepak Mobiles & Electronics Shop">
+  <meta property="og:description" content="Your destination for smartphones, mobile accessories and everyday electronics.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=85">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101827;--navy2:#17243a;--panel:#1c2a41;--blue:#3b82f6;--cyan:#42d9e8;--gold:#ffca63;--white:#f7f9ff;--muted:#b4c0d3;--line:rgba(255,255,255,.12);--max:1180px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{font-family:"DM Sans",sans-serif;background:var(--navy);color:var(--white);line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+    .container{width:min(var(--max),calc(100% - 42px));margin:auto}
+    .topbar{background:linear-gradient(90deg,var(--blue),#6549dc);padding:8px 15px;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:50;background:rgba(16,24,39,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Outfit,sans-serif;font-size:1.27rem;font-weight:900;line-height:1.05}
+    .brand-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#081421;font-size:1.45rem}
+    .brand em{display:block;color:var(--cyan);font-style:normal;font-size:.7rem;letter-spacing:.2em;margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:25px;color:#d8e2f3;font-size:.9rem;font-weight:700}
+    .nav-links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:8px;background:linear-gradient(110deg,var(--cyan),#76b8ff);color:#071522;font-weight:900;font-size:.9rem;transition:.25s;border:0;cursor:pointer}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(66,217,232,.2)}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.4);color:white}
+    .menu-btn{display:none;background:none;border:0;color:white;font-size:1.7rem;cursor:pointer}
+    .hero{min-height:660px;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(10,17,30,.97),rgba(10,17,30,.83) 48%,rgba(10,17,30,.2)),url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=2000&q=90") center/cover}
+    .hero:after{content:"";position:absolute;bottom:0;left:0;right:0;height:130px;background:linear-gradient(transparent,var(--navy))}
+    .hero-content{position:relative;z-index:1;max-width:740px;padding:90px 0 115px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:.78rem;font-weight:900;letter-spacing:.17em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:27px;height:2px;background:var(--cyan)}
+    h1,h2,h3{font-family:Outfit,sans-serif;text-transform:uppercase;line-height:1.02}
+    h1{font-size:clamp(3.3rem,7.7vw,6.8rem);font-weight:900;letter-spacing:-.035em;margin:22px 0}
+    h1 span{background:linear-gradient(90deg,var(--cyan),#8db9ff);background-clip:text;color:transparent}
+    .hero p{max-width:570px;color:#d2dced;font-size:1.07rem;margin-bottom:30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:44px}
+    .hero-stats strong{display:block;color:var(--gold);font-family:Outfit;font-size:1.2rem}
+    .hero-stats span{font-size:.82rem;color:#d3ddec}
+    section{padding:92px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:36px}
+    .section-head h2{font-size:clamp(2.5rem,5vw,4.1rem);margin-top:13px}
+    .section-head p{max-width:440px;color:var(--muted)}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+    .category{position:relative;isolation:isolate;min-height:275px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+    .category img{position:absolute;inset:0;height:100%;z-index:-2;transition:transform .55s}
+    .category:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(8,15,27,.97),rgba(8,15,27,.05) 85%)}
+    .category:hover img{transform:scale(1.08)}
+    .category-copy{position:absolute;bottom:20px;left:20px;right:15px}
+    .category-copy small{color:var(--cyan);font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+    .category h3{font-size:1.65rem;margin-top:6px}
+    .category p{font-size:.82rem;color:#c5d2e6;margin-top:5px}
+    .about{background:linear-gradient(130deg,#17243a,#1a2942)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:62px;align-items:center}
+    .about-image{position:relative}
+    .about-image img{height:500px;border-radius:15px}
+    .image-note{position:absolute;right:-16px;bottom:25px;padding:16px 20px;border-radius:10px;background:var(--gold);color:#172033;font-family:Outfit;font-weight:900;text-transform:uppercase}
+    .about-copy h2{font-size:clamp(2.7rem,5vw,4.2rem);margin:15px 0 20px}
+    .about-copy p{color:var(--muted);margin-bottom:15px}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}
+    .checks span{font-weight:700;font-size:.9rem}.checks span:before{content:"✓";color:var(--cyan);margin-right:9px}
+    .products{background:var(--navy)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .product{border-radius:13px;overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:.25s}
+    .product:hover{transform:translateY(-6px);border-color:rgba(66,217,232,.6)}
+    .product-image{height:225px;position:relative;overflow:hidden;background:#24334c}
+    .product-image img{height:100%;transition:transform .5s}
+    .product:hover .product-image img{transform:scale(1.06)}
+    .tag{position:absolute;top:14px;left:14px;background:var(--gold);color:#1b2433;border-radius:5px;padding:5px 10px;font-size:.68rem;font-weight:900;text-transform:uppercase}
+    .product-body{padding:20px}
+    .product-body h3{font-size:1.45rem;margin-bottom:8px}
+    .product-body p{font-size:.86rem;color:var(--muted);min-height:48px}
+    .product-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:17px}
+    .product-bottom strong{color:var(--cyan);font-size:.85rem}
+    .product-bottom a{font-weight:800;font-size:.84rem}.product-bottom a:hover{color:var(--cyan)}
+    .features{background:linear-gradient(110deg,#3b82f6,#4c5bd4);color:white}
+    .features .eyebrow{color:#d8fbff}.features .eyebrow:before{background:#d8fbff}
+    .features-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:37px}
+    .feature{padding-top:19px;border-top:2px solid rgba(255,255,255,.4)}
+    .feature b{font-family:Outfit;font-size:2.7rem;display:block;color:#d7fbff}
+    .feature h3{font-size:1.15rem;margin:8px 0}
+    .feature p{font-size:.86rem;color:#e0e9ff}
+    .promo{padding:0 0 92px}
+    .promo-box{padding:55px 58px;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:25px;border:1px solid var(--line);background:linear-gradient(100deg,rgba(13,23,40,.96),rgba(13,23,40,.55)),url("https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1600&q=85") center/cover}
+    .promo-box h2{font-size:clamp(2.4rem,5vw,4rem);max-width:650px}
+    .promo-box p{color:#d1dced;margin-top:12px}
+    .contact{background:#17243a}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}
+    .contact h2{font-size:clamp(2.8rem,5vw,4.3rem);margin:15px 0}
+    .contact-intro{color:var(--muted);max-width:430px}
+    .contact-details{display:grid;gap:16px;margin-top:28px}
+    .contact-row{display:flex;align-items:center;gap:14px}
+    .contact-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:10px;background:#263b5c;color:var(--cyan);font-size:1.2rem}
+    .contact-row small{display:block;color:var(--muted);font-size:.75rem}
+    .contact-row strong{font-size:.95rem;overflow-wrap:anywhere}
+    .contact-card{padding:29px;border-radius:14px;background:#101827;border:1px solid var(--line)}
+    .contact-card h3{font-size:1.8rem;margin-bottom:8px}
+    .contact-card>p{font-size:.87rem;color:var(--muted);margin-bottom:20px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    input,select,textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:8px;background:#1b2a41;color:white;font:inherit;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--cyan)}
+    textarea{grid-column:1/-1;min-height:110px;resize:vertical}
+    .form-grid button{grid-column:1/-1}
+    footer{background:#0a111e;border-top:1px solid var(--line);padding:27px 0}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:.82rem}
+    .social{display:flex;gap:18px}.social a:hover{color:var(--cyan)}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    .backtop{position:fixed;right:20px;bottom:20px;width:45px;height:45px;border:0;border-radius:50%;background:var(--cyan);color:#071522;font-size:1.25rem;font-weight:900;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:30}.backtop.show{opacity:1;pointer-events:auto}
+    @media(max-width:900px){.nav-links{gap:14px}.nav-cta{display:none}.categories{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.features-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.container{width:min(var(--max),calc(100% - 30px))}.nav{height:69px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;background:#111d30;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:620px;background-position:62% center}.hero-content{padding:75px 0 100px}.hero p{font-size:1rem}section{padding:70px 0}.section-head{display:block}.section-head p{margin-top:14px}.categories{gap:11px}.category{min-height:230px}.category-copy{left:14px;bottom:15px}.category h3{font-size:1.4rem}.about-grid,.contact-grid{grid-template-columns:1fr}.about-image img{height:360px}.image-note{right:9px}.product-grid{grid-template-columns:1fr 1fr}.product-image{height:185px}.product-body{padding:15px}.product-body h3{font-size:1.2rem}.product-body p{font-size:.8rem}.promo-box{display:block;padding:35px 25px}.promo-box .btn{margin-top:22px}.footer-inner{flex-direction:column;text-align:center}}
+    @media(max-width:430px){h1{font-size:3.3rem}.categories,.product-grid{grid-template-columns:1fr}.category{min-height:255px}.product-image{height:235px}.checks{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-grid textarea,.form-grid button{grid-column:auto}.hero-stats{gap:17px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ElectronicsStore",
+    "name":"Deepak Mobiles & Electronics Shop",
+    "description":"Mobile phones, accessories, gadgets and electronics product enquiries.",
+    "telephone":"+91-9011467516",
+    "sameAs":["https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng=="]
+  }
+  </script>
+</head>
+<body>
+  <div class="topbar">Smart choices • Everyday technology • Friendly service</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Deepak Mobiles and Electronics home"><span class="brand-icon">✦</span><span>DEEPAK MOBILES<em>& ELECTRONICS SHOP</em></span></a>
+      <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <a class="btn nav-cta" href="#contact">Enquire Now ↗</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container"><div class="hero-content">
+        <span class="eyebrow">Welcome to Deepak Mobiles & Electronics</span>
+        <h1>TECH THAT<br>KEEPS YOU<br><span>CONNECTED.</span></h1>
+        <p>Explore smartphones, mobile accessories, smart gadgets and everyday electronics. Get in touch with us for product details, availability and enquiries.</p>
+        <div class="actions"><a class="btn" href="#products">Explore Products ↗</a><a class="btn btn-outline" href="#contact">Contact Our Shop</a></div>
+        <div class="hero-stats"><div><strong>SMARTPHONES</strong><span>Stay connected</span></div><div><strong>ACCESSORIES</strong><span>Everyday essentials</span></div><div><strong>ELECTRONICS</strong><span>Useful technology</span></div></div>
+      </div></div>
+    </section>
+
+    <section id="categories">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Browse our range</span><h2>SHOP BY CATEGORY</h2></div><p>Find the technology and accessories you are looking for. Contact the shop to confirm brands, models, stock and current prices.</p></div>
+        <div class="categories">
+          <a class="category reveal" href="#products"><img loading="lazy" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85" alt="Modern smartphone"><div class="category-copy"><small>Stay connected</small><h3>SMARTPHONES</h3><p>Explore mobile phone options</p></div></a>
+          <a class="category reveal" href="#products"><img loading="lazy" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85" alt="Wireless headphones"><div class="category-copy"><small>Sound and style</small><h3>AUDIO GADGETS</h3><p>Earphones and headphones</p></div></a>
+          <a class="category reveal" href="#products"><img loading="lazy" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Smart watch"><div class="category-copy"><small>Stay in sync</small><h3>SMART WATCHES</h3><p>Wearable tech and accessories</p></div></a>
+          <a class="category reveal" href="#products"><img loading="lazy" src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=700&q=85" alt="Consumer electronic devices"><div class="category-copy"><small>Modern living</small><h3>ELECTRONICS</h3><p>Useful devices for daily life</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=1000&q=85" alt="Smartphone and mobile accessories display"><div class="image-note">Your tech, your way</div></div>
+        <div class="about-copy reveal"><span class="eyebrow">About our shop</span><h2>YOUR EVERYDAY TECH DESTINATION.</h2><p>At Deepak Mobiles & Electronics Shop, we want to make it easier for you to explore mobile phones, accessories and useful electronic products.</p><p>Whether you are looking for a new smartphone, a charging accessory or a gadget for everyday use, contact us with your requirements. We can help you check product details and availability.</p><div class="checks"><span>Mobile product enquiries</span><span>Accessory options</span><span>Electronics range</span><span>Friendly assistance</span></div><a class="btn" href="#contact">Talk to Our Shop ↗</a></div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head reveal"><div><span class="eyebrow">Featured categories</span><h2>EXPLORE PRODUCTS</h2></div><p>Product images are illustrative. Ask us about available brands, specifications, models, warranty details and prices before purchasing.</p></div>
+        <div class="product-grid">
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=85" alt="Smartphone product"><span class="tag">Mobile phones</span></div><div class="product-body"><h3>SMARTPHONES</h3><p>Explore smartphone models, features, storage options and colours.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Headphones and audio accessory"><span class="tag">Audio</span></div><div class="product-body"><h3>EARPHONES & HEADPHONES</h3><p>Ask about wired, wireless and Bluetooth audio options.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Smart watch wearable"><span class="tag">Wearables</span></div><div class="product-body"><h3>SMART WATCHES</h3><p>Discover wearable devices and check compatible features.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=85" alt="Mobile headphones and accessories"><span class="tag">Accessories</span></div><div class="product-body"><h3>MOBILE ACCESSORIES</h3><p>Cases, screen protection and other everyday mobile essentials.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1609592806596-b43badaf5f0a?auto=format&fit=crop&w=800&q=85" alt="Phone charging cable and charger"><span class="tag">Power</span></div><div class="product-body"><h3>CHARGERS & CABLES</h3><p>Ask about charging accessories and device compatibility.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+          <article class="product reveal"><div class="product-image"><img loading="lazy" src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=85" alt="Home electronic gadgets"><span class="tag">Electronics</span></div><div class="product-body"><h3>ELECTRONIC GADGETS</h3><p>Explore useful electronic devices and home technology options.</p><div class="product-bottom"><strong>Ask for price</strong><a href="#contact">Enquire ↗</a></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container"><span class="eyebrow">A better shopping experience</span><h2 style="font-size:clamp(2.8rem,5vw,4.3rem);margin-top:14px">GET THE DETAILS BEFORE YOU BUY.</h2>
+        <div class="features-grid">
+          <div class="feature reveal"><b>01</b><h3>CHECK AVAILABILITY</h3><p>Ask us to confirm whether your preferred product or model is in stock.</p></div>
+          <div class="feature reveal"><b>02</b><h3>COMPARE FEATURES</h3><p>Review specifications and compatibility before choosing a device.</p></div>
+          <div class="feature reveal"><b>03</b><h3>ASK ABOUT WARRANTY</h3><p>Confirm applicable brand warranty and included accessories.</p></div>
+          <div class="feature reveal"><b>04</b><h3>CONNECT WITH US</h3><p>Call or message the shop with your product requirements.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="promo"><div class="container"><div class="promo-box reveal"><div><span class="eyebrow">Need a new device?</span><h2>LET'S FIND THE RIGHT TECH FOR YOU.</h2><p>Tell us what you need and ask about current product availability.</p></div><a class="btn" href="https://wa.me/919011467516" target="_blank" rel="noopener">WhatsApp the Shop ↗</a></div></div></div>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal"><span class="eyebrow">Contact Deepak Mobiles</span><h2>LET'S CONNECT.</h2><p class="contact-intro">Have a question about a smartphone, accessory or electronic product? Contact us by phone, WhatsApp or Instagram.</p>
+          <div class="contact-details">
+            <a class="contact-row" href="tel:+919011467516"><span class="contact-icon">☎</span><span><small>Call us</small><strong>9011467516</strong></span></a>
+            <a class="contact-row" href="https://wa.me/919011467516" target="_blank" rel="noopener"><span class="contact-icon">✆</span><span><small>WhatsApp</small><strong>Chat with our shop</strong></span></a>
+            <a class="contact-row" href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener"><span class="contact-icon">◎</span><span><small>Instagram</small><strong>@scorpionsnet</strong></span></a>
+          </div>
+        </div>
+        <div class="contact-card reveal"><h3>SEND A PRODUCT ENQUIRY</h3><p>Enter your details and we'll prepare a WhatsApp message for you.</p>
+          <form id="enquiryForm" class="form-grid">
+            <input id="customerName" type="text" placeholder="Your name" aria-label="Your name" required>
+            <input id="customerPhone" type="tel" placeholder="Your phone number" aria-label="Your phone number">
+            <select id="interest" aria-label="Product category" required><option value="">Choose a category</option><option>Smartphones</option><option>Earphones & Headphones</option><option>Smart Watches</option><option>Mobile Accessories</option><option>Chargers & Cables</option><option>Electronic Gadgets</option><option>Other</option></select>
+            <input id="model" type="text" placeholder="Brand / model (optional)" aria-label="Brand or model">
+            <textarea id="message" placeholder="Tell us what product you are looking for..." aria-label="Your message"></textarea>
+            <button class="btn" type="submit">Send Enquiry on WhatsApp ↗</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-icon">✦</span><span>DEEPAK MOBILES<em>& ELECTRONICS SHOP</em></span></a><span>© <span id="year"></span> Deepak Mobiles & Electronics Shop.</span><div class="social"><a href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener">Instagram ↗</a><a href="tel:+919011467516">Call Us</a></div></div></footer>
+  <button class="backtop" aria-label="Back to top">↑</button>
+  <script>
+    const menuBtn=document.querySelector('.menu-btn'),nav=document.querySelector('.nav-links');
+    menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const backtop=document.querySelector('.backtop');window.addEventListener('scroll',()=>backtop.classList.toggle('show',window.scrollY>500));backtop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('customerName').value.trim();
+      const phone=document.getElementById('customerPhone').value.trim();
+      const category=document.getElementById('interest').value;
+      const model=document.getElementById('model').value.trim();
+      const message=document.getElementById('message').value.trim();
+      const text=`Hello Deepak Mobiles & Electronics Shop! I have a product enquiry.%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ACategory: ${encodeURIComponent(category)}%0ABrand / model: ${encodeURIComponent(model||'Not specified')}%0AMessage: ${encodeURIComponent(message||'Please share available options and prices.')}`;
+      window.open('https://wa.me/919011467516?text='+text,'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
